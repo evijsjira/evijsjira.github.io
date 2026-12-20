@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>m自调任务表(超详细)_每日自律打卡表格模板_任务管理与复盘清单</title>
+<meta name="description" content="m自调任务表(超详细)提供每日自律打卡、任务拆解、优先级排序与每周复盘完整模板，含可打印清单、分时段安排与习惯追踪方法，帮助高效执行与持续改进。">
+<meta name="keywords" content="m自调任务表,自律打卡表,任务清单模板,每日计划表,自我调节任务表">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="m自调任务表(超详细)｜自律打卡与任务管理模板">
+<meta property="og:description" content="超详细的 m自调任务表 使用指南：任务拆解、时段分配、打卡记录、复盘清单与打印模板。">
+<link rel="canonical" href="https://example.com/m-zidiao-renwubiao/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "m自调任务表(超详细)",
+  "url": "https://example.com/m-zidiao-renwubiao/",
+  "inLanguage": "zh-CN",
+  "description": "m自调任务表(超详细)品牌官网，提供每日自律打卡表、任务拆解模板与复盘方法。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "m自调任务表(超详细)",
+    "url": "https://example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#134b5f;
+  --brand-light:#e6f2f6;
+  --accent:#e08e45;
+  --accent-soft:#fdecd9;
+  --ink:#1b2430;
+  --ink-2:#41505e;
+  --ink-3:#6b7a88;
+  --line:#d8e2e8;
+  --bg:#f7fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(19,75,95,.08);
+  --shadow-hover:0 14px 36px rgba(19,75,95,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+ul{padding-left:1.15rem;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.12rem;font-weight:800;letter-spacing:.3px;color:var(--brand-dark);
+  white-space:nowrap;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:.7rem;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:900;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.92rem;font-weight:700;
+  border-radius:.7rem;padding:.5rem .8rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:.6rem;
+  font-size:.93rem;color:var(--ink-2);font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 82% -12%,rgba(224,142,69,.22),transparent 60%),
+    radial-gradient(900px 480px at 8% 105%,rgba(31,111,139,.22),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,#f2f8fa 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+  padding:3.4rem 0 3.8rem;
+}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#8a4d13;
+  font-size:.8rem;font-weight:800;letter-spacing:.08em;
+  padding:.3rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,3.6vw,2.7rem);
+  line-height:1.28;margin:0 0 1rem;color:var(--brand-dark);letter-spacing:.5px;
+}
+.hero h1 .hl{color:var(--accent);}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.6rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.35rem;border-radius:.8rem;font-weight:800;font-size:.97rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,139,.28);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(31,111,139,.34);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;list-style:none;padding:0;margin:0;}
+.hero-stats li{min-width:5.5rem;}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+.hero-stats span{font-size:.83rem;color:var(--ink-3);}
+.hero-figure{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  overflow:hidden;border:1px solid var(--line);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--ink-3);padding:.7rem 1rem;border-top:1px solid var(--line);
+  background:#fbfdfe;
+}
+
+/* ===== Section common ===== */
+section{padding:3.4rem 0;}
+.sec-head{max-width:60ch;margin-bottom:2rem;}
+.sec-head .tag{
+  font-size:.8rem;font-weight:800;letter-spacing:.1em;color:var(--brand);
+  text-transform:uppercase;
+}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.95rem);line-height:1.35;margin:.35rem 0 .7rem;
+  color:var(--brand-dark);
+}
+.sec-head p{margin:0;color:var(--ink-2);}
+.alt-bg{background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ===== Cards grid ===== */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(19,75,95,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9d6e1;
+}
+.card h3{font-size:1.08rem;margin:0 0 .5rem;color:var(--brand-dark);}
+.card p{margin:0 0 .6rem;color:var(--ink-2);font-size:.95rem;}
+.card .num{
+  display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:.6rem;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:900;font-size:.9rem;margin-bottom:.7rem;
+}
+.card ul{margin:.4rem 0 0;font-size:.93rem;color:var(--ink-2);}
+.card li{margin-bottom:.3rem;}
+
+/* ===== Table / template ===== */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.93rem;}
+caption{caption-side:top;text-align:left;padding:.9rem 1rem;font-weight:800;color:var(--brand-dark);border-bottom:1px solid var(--line);}
+th,td{padding:.7rem .85rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;}
+thead th{background:var(--brand-light);color:var(--brand-dark);font-weight:800;white-space:nowrap;}
+tbody tr:nth-child(even){background:#fbfdfe;}
+tbody tr:hover{background:#f0f8fb;}
+td .pill{
+  display:inline-block;padding:.12rem .55rem;border-radius:999px;font-size:.78rem;font-weight:700;
+}
+.pill-high{background:#fde8e2;color:#9c3412;}
+.pill-mid{background:var(--accent-soft);color:#8a4d13;}
+.pill-low{background:#e2f3ec;color:#1d6b4d;}
+
+/* ===== Filter + list ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem;}
+.toolbar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.68rem .9rem;border-radius:.75rem;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .85rem;border-radius:999px;font-size:.86rem;font-weight:700;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.chip:hover{background:var(--brand-light);color:var(--brand-dark);}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-note{font-size:.86rem;color:var(--ink-3);margin:0 0 1rem;}
+.task-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);}
+.task-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.task-item:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.task-item .meta{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:.45rem;}
+.task-item h3{font-size:1rem;margin:0 0 .35rem;color:var(--brand-dark);}
+.task-item p{margin:0;font-size:.92rem;color:var(--ink-2);}
+.task-item .tagc{font-size:.78rem;color:var(--brand);font-weight:700;background:var(--brand-light);padding:.1rem .55rem;border-radius:999px;}
+.empty{color:var(--ink-3);font-size:.92rem;padding:1rem 0;display:none;}
+
+/* ===== Interaction panel ===== */
+.action-bar{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);padding:.6rem 1rem;border-radius:.75rem;font-size:.9rem;font-weight:700;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+}
+.act:hover{background:var(--brand-light);color:var(--brand-dark);border-color:#b9d6e1;transform:translateY(-2px);}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act[data-saved].on{background:var(--accent);border-color:var(--accent);}
+
+/* ===== Steps ===== */
+.steps{counter-reset:s;display:grid;gap:1.1rem;grid-template-columns:repeat(2,1fr);}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.3rem 1.3rem 3.4rem;box-shadow:0 2px 10px rgba(19,75,95,.05);
+  transition:box-shadow .2s ease,transform .2s ease;
+}
+.step:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:1.1rem;top:1.2rem;
+  width:1.7rem;height:1.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.85rem;font-weight:900;
+  display:grid;place-items:center;
+}
+.step h3{margin:0 0 .4rem;font-size:1.03rem;color:var(--brand-dark);}
+.step p{margin:0;font-size:.94rem;color:var(--ink-2);}
+
+/* ===== FAQ ===== */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;}
+.faq details{border-bottom:1px solid var(--line);}
+.faq details:last-child{border-bottom:none;}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:800;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .18s ease;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";font-weight:800;color:var(--brand);flex:0 0 auto;}
+.faq details[open] summary{background:var(--brand-light);}
+.faq details[open] summary::after{content:"－";}
+.faq summary:hover{background:#f0f8fb;}
+.faq .faq-body{padding:.2rem 1.2rem 1.1rem;font-size:.94rem;color:var(--ink-2);}
+.faq .faq-body p{margin:.5rem 0 0;}
+
+/* ===== Note / CTA ===== */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf4f8;border-radius:var(--radius);padding:2.2rem;box-shadow:var(--shadow);
+  display:flex;flex-wrap:wrap;gap:1.4rem;justify-content:space-between;align-items:center;
+}
+.cta h2{color:#fff;margin:0 0 .5rem;font-size:1.5rem;}
+.cta p{margin:0;color:#d5e8f0;max-width:52ch;}
+.cta .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff;}
+
+/* ===== Toast & modal & top ===== */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.15rem;border-radius:.8rem;
+  font-size:.9rem;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.2);z-index:80;
+  transition:transform .3s cubic-bezier(.2,.8,.2,1);max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(19,35,45,.55);display:none;
+  place-items:center;padding:1rem;z-index:90;
+}
+.modal.open{display:grid;}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.28);position:relative;max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand-dark);}
+.modal-box p{color:var(--ink-2);font-size:.94rem;margin:.5rem 0;}
+.modal-close{
+  position:absolute;right:.8rem;top:.7rem;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-weight:900;font-size:1rem;line-height:1;
+}
+.modal-close:hover{background:var(--accent-soft);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;font-weight:900;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,111,139,.34);z-index:70;opacity:0;pointer-events:none;
+  transform:translateY(12px);transition:opacity .25s ease,transform .25s ease,background .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.to-top:hover{background:var(--brand-dark);}
+
+/* ===== Footer ===== */
+.site-footer{background:#123a4a;color:#c7dde6;padding:2.8rem 0 1.6rem;margin-top:.5rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3,.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#a9c6d2;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#c7dde6;}
+.site-footer a:hover{color:#f3c48c;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.84rem;color:#93b3c1;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0 3rem;}
+  .hero p.lead{max-width:none;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem;}
+  .main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(19,75,95,.1);}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem .9rem .8rem;}
+  .main-nav a{padding:.7rem .5rem;border-bottom:1px solid #eef4f7;}
+  .header-inner{position:relative;}
+  section{padding:2.4rem 0;}
+  .grid-3,.grid-2,.task-list,.steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .cta{padding:1.6rem;flex-direction:column;align-items:flex-start;}
+  .hero-stats{gap:1rem;}
+}
+@media (max-width:420px){
+  .logo{font-size:1rem;}
+  .logo .mark{width:1.8rem;height:1.8rem;font-size:.9rem;}
+  .btn{width:100%;}
+  .hero-actions{width:100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="mark" aria-hidden="true">M</span><span>m自调任务表(超详细)</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">模板概览</a></li>
+        <li><a href="#structure">表格结构</a></li>
+        <li><a href="#tasks">任务示例</a></li>
+        <li><a href="#method">使用方法</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">每日自律 · 任务拆解 · 复盘闭环</span>
+        <h1><span class="hl">m自调任务表</span>(超详细)｜把“想做”变成“今天完成”的自律执行手册</h1>
+        <p class="lead">m自调任务表(超详细)是一套面向学习、工作与生活管理的可执行模板：先拆解目标，再按优先级与时段排布，最后用打卡与复盘闭环。它把模糊的自我要求转成一张能打钩、能量化、能追踪的清单。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#structure">查看表格结构</a>
+          <a class="btn btn-ghost" href="#tasks">浏览任务示例</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>9</strong><span>核心字段</span></li>
+          <li><strong>4</strong><span>优先级等级</span></li>
+          <li><strong>7</strong><span>每日复盘项</span></li>
+          <li><strong>12</strong><span>周度指标</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/zidiao-tablet/900/675" alt="桌面上的 m自调任务表 手写清单与打卡记录本，配有时段计划与勾选栏" loading="eager" width="900" height="675">
+        <figcaption>m自调任务表以“目标—拆解—执行—复盘”四段式构成，既可电子填写，也可直接打印成纸质打卡表。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Overview</span>
+        <h2>为什么需要一份超详细的自调任务表</h2>
+        <p>任务量并不大，但一天结束时常常想不起做了什么；计划写得漂亮，执行到一半就散架。m自调任务表针对这些常见问题，把任务从“愿望”降维到“动作”，让每一天都可核对、可调整。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>把目标拆到可执行颗粒</h3>
+          <p>任务表中的每条任务必须能在一小时内启动，并明确“产出物”。拆解不足的目标会在执行时反复拖延。</p>
+          <ul>
+            <li>目标—里程碑—每日动作三层结构</li>
+            <li>每条任务写出动词与对象</li>
+            <li>标注预计时长，便于排时段</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>优先级先于时长</h3>
+          <p>一天的时间有限，m自调任务表用四级优先级标记，让重要且紧急的事项优先落位，避免被琐事占满。</p>
+          <ul>
+            <li>P1 必须完成，P2 应当完成</li>
+            <li>P3 可穿插，P4 留作缓冲</li>
+            <li>未完成项自动带入次日</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>用打卡替代“感觉”</h3>
+          <p>打卡记录能回答三个问题：做了几天、漏在哪里、什么时候效率高。任务表因此成为自律的可视化证据。</p>
+          <ul>
+            <li>完成率、连续天数、时段分布</li>
+            <li>差异原因简记一格</li>
+            <li>周度汇总自动形成趋势</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="structure" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Template</span>
+        <h2>m自调任务表(超详细)的九项核心字段</h2>
+        <p>下表展示的是每日主表的字段设计与填写要求。字段不必全部填满，但建议至少保留序号、任务、优先级、预计时长与完成标记，这五项决定了任务表能否真正跑起来。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>每日 m自调任务表 字段说明（含填写要点与常见错误）</caption>
+          <thead>
+            <tr>
+              <th scope="col">字段</th>
+              <th scope="col">填写要点</th>
+              <th scope="col">示例</th>
+              <th scope="col">常见错误</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>日期 / 星期</td>
+              <td>精确到日，便于连续统计与回溯</td>
+              <td>12/03 周四</td>
+              <td>只写“今天”，无法累计</td>
+            </tr>
+            <tr>
+              <td>序号</td>
+              <td>按执行顺序编号，便于复盘引用</td>
+              <td>1、2、3</td>
+              <td>顺序跳号，复盘对不上</td>
+            </tr>
+            <tr>
+              <td>任务名称</td>
+              <td>写“动词＋对象＋产出”，避免笼统</td>
+              <td>整理第三章笔记为一页提纲</td>
+              <td>写“学习”“努力”无法判定</td>
+            </tr>
+            <tr>
+              <td>所属目标</td>
+              <td>对应月度或周度目标，保持方向一致</td>
+              <td>月度写作目标</td>
+              <td>任务与目标脱节</td>
+            </tr>
+            <tr>
+              <td>优先级</td>
+              <td>四级标记，先判别再做时间排布</td>
+              <td><span class="pill pill-high">P1</span></td>
+              <td>全部标为最高级</td>
+            </tr>
+            <tr>
+              <td>预计时长</td>
+              <td>以 15 分钟为单位估算，留缓冲</td>
+              <td>45 分钟</td>
+              <td>估算过低导致全盘延误</td>
+            </tr>
+            <tr>
+              <td>时间块</td>
+              <td>绑定具体时段，减少临时决策</td>
+              <td>09:30–10:15</td>
+              <td>只写上午，容易推迟</td>
+            </tr>
+            <tr>
+              <td>完成标记</td>
+              <td>打钩或标注完成比例，半完成也需记录</td>
+              <td>√ / 60%</td>
+              <td>完成与未完成一律留空</td>
+            </tr>
+            <tr>
+              <td>复盘简记</td>
+              <td>一格写清干扰因素或改进点</td>
+              <td>手机通知打断两次</td>
+              <td>只写“效率低”无改进线索</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="action-bar">
+        <button class="act" id="likeBtn" type="button" aria-pressed="false">👍 有用 <span id="likeCount">1286</span></button>
+        <button class="act" id="saveBtn" type="button" aria-pressed="false" data-saved>☆ 收藏模板</button>
+        <button class="act" id="copyBtn" type="button">🔗 复制本页链接</button>
+        <button class="act" id="shareBtn" type="button">📤 分享提示</button>
+        <button class="act" id="authorBtn" type="button">✎ 模板说明</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="tasks">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Examples</span>
+        <h2>场景化任务示例：按标签筛选你的自调清单</h2>
+        <p>下面的任务条目均按 m自调任务表 的写法整理，包含可立即照搬的动作描述。输入关键词或点击标签即可筛选，结果会实时反馈。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="taskSearch" placeholder="输入关键词搜索任务，例如：复习、睡眠、写作" aria-label="搜索任务示例">
+        <div class="chips" role="group" aria-label="任务标签筛选">
+          <button class="chip active" data-tag="all" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-tag="学习" aria-pressed="false" type="button">学习</button>
+          <button class="chip" data-tag="工作" aria-pressed="false" type="button">工作</button>
+          <button class="chip" data-tag="健康" aria-pressed="false" type="button">健康</button>
+          <button class="chip" data-tag="生活" aria-pressed="false" type="button">生活</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">当前显示全部任务示例。</p>
+
+      <ul class="task-list" id="taskList">
+        <li class="task-item" data-tag="学习" data-text="章节提纲 笔记整理 复习 番茄钟">
+          <div class="meta"><span class="pill pill-high">P1</span><span class="tagc">学习</span><span class="pill pill-low">45分钟</span></div>
+          <h3>把第三章内容整理成一页提纲</h3>
+          <p>用主动回忆法默写要点，再用红笔补齐遗漏，最后贴到书桌前作为次日速览。任务表中标记产出物“一页提纲”。</p>
+        </li>
+        <li class="task-item" data-tag="学习" data-text="英语 听力 复盘 错题">
+          <div class="meta"><span class="pill pill-mid">P2</span><span class="tagc">学习</span><span class="pill pill-low">30分钟</span></div>
+          <h3>英语听力精听并记录三个盲区</h3>
+          <p>选一段两分钟材料，第一遍盲听、第二遍对照原文、第三遍跟读，把听不懂的连读与生词写入任务表复盘格。</p>
+        </li>
+        <li class="task-item" data-tag="工作" data-text="邮件 清单 优先级 会议准备">
+          <div class="meta"><span class="pill pill-high">P1</span><span class="tagc">工作</span><span class="pill pill-low">25分钟</span></div>
+          <h3>会议前十分钟：列出三条结论与两个待决问题</h3>
+          <p>把会议从“讨论”变成“决策”。在任务表的时间块中固定在会议前执行，完成后打钩并记录会议实际输出。</p>
+        </li>
+        <li class="task-item" data-tag="工作" data-text="深度工作 专注 手机 静音">
+          <div class="meta"><span class="pill pill-mid">P2</span><span class="tagc">工作</span><span class="pill pill-low">90分钟</span></div>
+          <h3>安排一段九十分钟的深度工作块</h3>
+          <p>手机置静音并放到视野之外，桌面只保留一个任务。m自调任务表建议把高难度任务与精力高峰对齐，减少切换成本。</p>
+        </li>
+        <li class="task-item" data-tag="健康" data-text="睡眠 早睡 熄灯 拉伸">
+          <div class="meta"><span class="pill pill-mid">P2</span><span class="tagc">健康</span><span class="pill pill-low">15分钟</span></div>
+          <h3>睡前十五分钟拉伸并记录就寝时间</h3>
+          <p>拉伸放松肩颈，同时把当天就寝时间写进任务表连续栏。连续记录一周即可看清睡眠规律与白天精力之间的关系。</p>
+        </li>
+        <li class="task-item" data-tag="健康" data-text="步行 喝水 记录 运动">
+          <div class="meta"><span class="pill pill-low">P3</span><span class="tagc">健康</span><span class="pill pill-low">20分钟</span></div>
+          <h3>午后步行二十分钟并记录饮水量</h3>
+          <p>把运动放在下午困倦的时段，用较低强度换回专注度。任务表里以“√ / ×”记录，连续天数作为周度指标之一。</p>
+        </li>
+        <li class="task-item" data-tag="生活" data-text="整理 桌面 物品 归位">
+          <div class="meta"><span class="pill pill-low">P3</span><span class="tagc">生活</span><span class="pill pill-low">10分钟</span></div>
+          <h3>下班前十分钟桌面归位</h3>
+          <p>只处理桌面上不超三件散落物品，避免大扫除式整理占用时间。m自调任务表强调“小动作、高频次”比集中整理更稳定。</p>
+        </li>
+        <li class="task-item" data-tag="生活" data-text="开销 记账 预算 睡前">
+          <div class="meta"><span class="pill pill-mid">P2</span><span class="tagc">生活</span><span class="pill pill-low">5分钟</span></div>
+          <h3>睡前补记账并核对当日支出</h3>
+          <p>当日账当日清，误差最小。把这项固定为任务表最后一行，作为日终收尾动作，也能形成心理上的“今天结束”信号。</p>
+        </li>
+      </ul>
+      <p class="empty" id="emptyNote">没有匹配的任务示例，请更换关键词或选择“全部”标签。</p>
+    </div>
+  </section>
+
+  <section id="method" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Workflow</span>
+        <h2>m自调任务表的六步使用流程</h2>
+        <p>从晚上准备到次日执行，再到周末汇总，m自调任务表(超详细)把一整天串成闭环。按顺序执行，通常两到三周即可形成稳定节奏。</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <h3>前一晚用五分钟列任务</h3>
+          <p>只列次日要做的事，控制在五到八条。超过八条说明拆解不够，或者优先级队列尚未清理。</p>
+        </article>
+        <article class="step">
+          <h3>给每条任务定优先级与时长</h3>
+          <p>先标 P1 与 P2，再填预计时长。两份不同事项同时为 P1 时，明确其中一项需在上午完成。</p>
+        </article>
+        <article class="step">
+          <h3>把任务放进时间块</h3>
+          <p>根据精力曲线安排：高难任务放上午，机械任务放午后。时间块之间保留十到十五分钟缓冲。</p>
+        </article>
+        <article class="step">
+          <h3>执行时只做打钩</h3>
+          <p>不要在任务表中反复修改计划，避免用“规划”代替“行动”。完成的打钩，未完成的写明卡点。</p>
+        </article>
+        <article class="step">
+          <h3>日终做七项复盘</h3>
+          <p>复盘项包括完成率、干扰来源、拖延时段、精力评分、改进动作、明日调整与一句总结，控制在三分钟内写完。</p>
+        </article>
+        <article class="step">
+          <h3>周末汇总十二项周度指标</h3>
+          <p>把每日数据汇总成连续记录天数、平均完成率、最高效时段等指标，用来看趋势而不是给自己打分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="deeper">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Method detail</span>
+        <h2>让任务表真正有效的三个细节</h2>
+        <p>同一份 m自调任务表，有人用出效率，有人用成负担，差别往往在细节处理上。下面三点是实践中最容易被忽略、却决定成败的部分。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>留白比排满更重要</h3>
+          <p>把预计时长的总和控制在可用时间的七成以内。剩下的三成用于应对突发事件、临时会议与精力低谷。任务表排得太满，往往先崩在第一条延误上。</p>
+        </article>
+        <article class="card">
+          <h3>未完成项要写明原因</h3>
+          <p>未完成不等于失败，但要留下线索：是时长估算过低、优先级排错，还是被外部打断。m自调任务表建议只在复盘格写一句，避免演变成情绪化自责。</p>
+        </article>
+        <article class="card">
+          <h3>每周只调整一个变量</h3>
+          <p>如果本周完成率偏低，不要同时修改时段、时长与任务数量。只调整时间块位置，观察三到五天，再决定下一步。变量过多就无法判断哪个改动有效。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于 m自调任务表(超详细)的常见问题</h2>
+        <p>以下问答整理自日常咨询中高频出现的疑问，点击即可展开查看。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>m自调任务表适合哪些人使用？</summary>
+          <div class="faq-body">
+            <p>适合需要自行安排时间的学生、自由职业者、远程办公者，以及希望建立稳定生活习惯的人。它不依赖团队协作，也不要求固定日程，核心在于把个人目标拆成可核对的动作。</p>
+            <p>如果你已经拥有待办工具但仍感觉混乱，问题通常不在工具数量，而在“优先级判据”与“复盘”这两个环节，这正是 m自调任务表重点设计的地方。</p>
+          </div>
+        </details>
+        <details>
+          <summary>必须使用纸质版还是电子版？</summary>
+          <div class="faq-body">
+            <p>两者皆可。纸质版的优势是书写时容易形成专注，电子版的优势是便于统计连续天数与周度指标。常见做法是日常用电子表记录数据，重要目标另打印一张纸质表贴在桌前。</p>
+          </div>
+        </details>
+        <details>
+          <summary>一天安排多少条任务比较合适？</summary>
+          <div class="faq-body">
+            <p>建议五到八条，其中 P1 不超过两条。数量过多会稀释注意力，过少则难以覆盖当天进度。任务表建议把沟通类事项合并成一条，把长任务拆成多个独立可判定的动作。</p>
+          </div>
+        </details>
+        <details>
+          <summary>连续打卡中断了怎么办？</summary>
+          <div class="faq-body">
+            <p>把“中断”视为数据，而不是失败评价。m自调任务表建议在连续记录旁保留一列中断原因，周末汇总时统一观察。真正需要警惕的不是偶尔中断，而是长期出现同一原因。</p>
+          </div>
+        </details>
+        <details>
+          <summary>如何避免任务表变成新的负担？</summary>
+          <div class="faq-body">
+            <p>控制填写成本。列出任务与打钩合计不应超过三分钟，复盘七项在晨间或日终完成，每项只写一句。若某字段长期空白，说明它对该阶段没有价值，可以先删掉。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把今天的任务写进表里</h2>
+          <p>从一张 m自调任务表开始，先完成两条 P1，再记录三个小时的使用方式。持续一周，你会得到一份属于自己的效率曲线。</p>
+        </div>
+        <div class="hero-actions" style="margin:0;">
+          <a class="btn btn-ghost" href="#structure">回到字段说明</a>
+          <a class="btn btn-ghost" href="#tasks">查看任务示例</a>
+        </div>
+      </div>
+      <div class="action-bar">
+        <button class="act" id="feedbackBtn" type="button">💬 反馈问题</button>
+        <button class="act" id="topLinkBtn" type="button">⬆ 返回页首导航</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>m自调任务表(超详细)</h4>
+        <p>一套以每日打卡、优先级排序与周度复盘为核心的任务管理模板，帮助用户把自律变成可记录、可调整的日常习惯。</p>
+        <p>内容说明：表中的任务示例与指标说明用于方法演示，请结合自身情况调整优先级与时长。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">模板概览</a></li>
+          <li><a href="#structure">表格结构</a></li>
+          <li><a href="#tasks">任务示例</a></li>
+          <li><a href="#method">使用方法</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>m自调任务表</li>
+          <li>自律打卡表模板</li>
+          <li>每日任务清单</li>
+          <li>任务拆解与复盘</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 m自调任务表(超详细) · 品牌官方网站</span>
+      <span>更新日期：2026/12/3</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗" type="button">×</button>
+    <h3 id="modalTitle">模板说明</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* Like */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'已标记为有用，感谢反馈':'已取消标记');
+  });
+
+  /* Save */
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('on',saved);
+    if(saved){saveBtn.removeAttribute('data-saved');}
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏模板':'☆ 收藏模板';
+    showToast(saved?'已收藏该模板，可在个人中心查看':'已取消收藏');
+  });
+
+  /* Copy link */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('页面链接已复制到剪贴板');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('分享提示：复制本页链接发送给同事，即可一起使用模板');
+  });
+
+  /* Modal */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  function openModal(title,html){
+    modalTitle.textContent=title;
+    modalBody.innerHTML=html;
+    modal.classList.add('open');
+    document.body.style.overflow='hidden';
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    document.body.style.overflow='';
+  }
+  var authorBtn=document.getElementById('authorBtn');
+  authorBtn.addEventListener('click',function(){
+    openModal('模板说明',
+      '<p>m自调任务表(超详细)由自调任务表编辑组维护，版本 2026.12，主表包含九项核心字段，配套日终七项复盘与周度十二项指标。</p>'+
+      '<p>建议每周只调整一个变量，例如时间块位置或任务数量，连续观察三到五天再决定是否保留。字段若有长期空白，可先删除以减少填写负担。</p>'+
+      '<p>打印建议：A4 横向排版，正反面各一张，正面为每日任务，反面为周度汇总。</p>');
+  });
+  var feedbackBtn=document.getElementById('feedbackBtn');
+  feedbackBtn.addEventListener('click',function(){
+    openModal('反馈问题',
+      '<p>如在使用 m自调任务表 时遇到字段疑问、排版错位或统计口径不清，欢迎通过页脚信息反馈。</p>'+
+      '<p>请尽量描述问题出现的场景，例如“优先级四级标记在纸质版中显示不清”，便于快速定位。</p>'+
+      '<p>你的反馈将用于下一版本的字段精简与说明补充。</p>');
+  });
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){ if(e.target===modal){closeModal();} });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&modal.classList.contains('open')){closeModal();} });
+
+  /* Task filter + search */
+  var search=document.getElementById('taskSearch');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items=Array.prototype.slice.call(document.querySelectorAll('.task-item'));
+  var resultNote=document.getElementById('resultNote');
+  var emptyNote=document.getElementById('emptyNote');
+  var currentTag='all';
+
+  function applyFilter(){
+    var q=search.value.trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(el){
+      var tag=el.getAttribute('data-tag');
+      var text=(el.getAttribute('data-text')+' '+el.querySelector('h3').textContent+' '+el.querySelector('p').textContent).toLowerCase();
+      var tagOk=(currentTag==='all'||tag===currentTag);
+      var qOk=(q===''||text.indexOf(q)>-1);
+      var ok=tagOk&&qOk;
+      el.style.display=ok?'':'none';
+      if(ok){shown++;}
+    });
+    if(shown===0){
+      emptyNote.style.display='block';
+      resultNote.textContent='未找到匹配结果。';
+    }else{
+      emptyNote.style.display='none';
+      var label=(currentTag==='all')?'全部任务示例':('“'+currentTag+'”类任务示例');
+      resultNote.textContent='当前显示 '+label+'，共 '+shown+' 条'+(q?'（关键词：'+q+'）':'')+'。';
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-pressed','false');});
+      c.classList.add('active');
+      c.setAttribute('aria-pressed','true');
+      currentTag=c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* Back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  document.getElementById('topLinkBtn').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+    showToast('已返回页首导航');
+  });
+})();
+</script>
+</body>
+</html>
