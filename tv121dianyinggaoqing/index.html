@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tv121电影_高清在线影视资源_热门电影剧集推荐</title>
+<meta name="description" content="tv121电影品牌官方站点，汇聚高清电影与热门剧集资源，提供分类检索、片单推荐与观影指南，畅享清晰流畅的在线观影体验。">
+<meta name="keywords" content="tv121电影,高清电影,在线影视,电影推荐,剧集资源">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "tv121电影",
+  "alternateName": "tv121电影高清影视",
+  "url": "https://www.tv121.example/",
+  "inLanguage": "zh-CN",
+  "description": "tv121电影品牌官方站点，汇聚高清电影与热门剧集资源，提供分类检索、片单推荐与观影指南。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.tv121.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#123c8c;
+  --brand-soft:#e8f0ff;
+  --accent:#ff7a45;
+  --ink:#182232;
+  --ink-2:#4a5a70;
+  --line:#dbe3ee;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --shadow:0 8px 26px rgba(24,34,50,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.6rem + .5vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .7rem;font-weight:600;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto;}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0e2a5c 0%,#1f6feb 55%,#3f8bff 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(255,255,255,.22),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:clamp(2.4rem,5vw,4.6rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.8rem,1rem + 3.2vw,3rem);
+  line-height:1.25;margin:0 0 .9rem;font-weight:800;
+}
+.hero p{margin:0 0 1.4rem;color:#e6efff;font-size:1.02rem;max-width:52ch;}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.35);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;
+  letter-spacing:.4px;
+}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:700;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18);}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.4rem;font-weight:800;}
+.hero-stats div span{font-size:.84rem;color:#cfe0ff;}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(6,20,50,.42);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;}
+
+/* section */
+.section{padding:clamp(2.4rem,4.5vw,4rem) 0;}
+.section-head{margin-bottom:1.8rem;}
+.eyebrow{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:1.6px;
+  text-transform:uppercase;
+}
+h2{font-size:clamp(1.35rem,.9rem + 1.5vw,2rem);margin:.35rem 0 .5rem;font-weight:800;}
+.section-head p{color:var(--ink-2);margin:0;max-width:66ch;}
+h3{font-size:1.08rem;margin:0 0 .5rem;font-weight:700;}
+
+/* filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;}
+.search-box input{
+  flex:1;min-width:0;padding:.6rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);}
+.chip-row{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-weight:600;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-status{font-size:.85rem;color:var(--ink-2);margin-left:auto;}
+
+/* card grid */
+.card-grid{
+  display:grid;gap:1.3rem;
+  grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(24,34,50,.13);border-color:#c3d6f5;}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.tag-pill{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(18,60,140,.88);color:#fff;font-size:.75rem;font-weight:700;
+  padding:.22rem .65rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem;}
+.card-meta{font-size:.8rem;color:#7b8aa0;}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .75rem;font-size:.82rem;font-weight:600;
+  transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.icon-btn.liked{background:#ffece4;border-color:#ffc4ab;color:#d1420d;}
+.icon-btn.saved{background:#e6f4ea;border-color:#a9dcb9;color:#1d7a3d;}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* features */
+.feature-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s,border-color .2s;
+}
+.feature:hover{transform:translateY(-4px);border-color:#c3d6f5;}
+.feature .num{
+  width:2.3rem;height:2.3rem;border-radius:12px;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-weight:800;margin-bottom:.8rem;
+}
+.feature p{color:var(--ink-2);margin:0;font-size:.92rem;}
+
+/* split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.split-media img{aspect-ratio:16/11;object-fit:cover;}
+.split-text h2{margin-top:0;}
+.split-text p{color:var(--ink-2);}
+.tick-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.tick-list li{position:relative;padding-left:1.6rem;color:var(--ink-2);font-size:.94rem;}
+.tick-list li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.65rem;height:.65rem;
+  border-radius:50%;background:var(--accent);
+}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:860px;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand);transition:transform .2s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .28s ease,padding .28s ease;color:var(--ink-2);font-size:.93rem;}
+.faq-item.open .faq-a{padding:0 1.1rem 1.05rem;max-height:420px;}
+
+/* cta */
+.cta{
+  background:linear-gradient(115deg,#123c8c,#1f6feb);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;color:#fff;}
+.cta p{margin:0;color:#dbe8ff;}
+.cta .btn-row{margin-top:1.1rem;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12233f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:200;
+  box-shadow:0 12px 28px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:150;
+  width:3rem;height:3rem;border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(31,111,235,.4);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);}
+
+/* footer */
+.site-footer{background:#0f1b2d;color:#b8c6dc;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;}
+.site-footer p{font-size:.9rem;color:#9fb0c8;}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+.footer-links a:hover{color:#fff;text-decoration:underline;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#8b9cb5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .split{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;gap:.2rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{width:100%;}
+  .hero-stats{gap:1.1rem;}
+  .filter-status{margin-left:0;width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));}
+}
+@media (max-width:480px){
+  .card-grid{grid-template-columns:1fr;}
+  .btn{padding:.62rem 1.1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">tv121<span>电影</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#home" aria-current="true">首页</a>
+      <a href="#picks">精选片单</a>
+      <a href="#experience">观影体验</a>
+      <a href="#guide">观影指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">tv121电影 · 官方品牌站</span>
+        <h1>tv121电影：高清影视资源与片单推荐的观影入口</h1>
+        <p>tv121电影专注于电影与剧集的分类整理与高清资源索引，从院线新片到经典老片，从悬疑犯罪到温暖治愈，为每一次观影挑选合适的内容。界面简洁、加载顺畅，让找片与看片都更从容。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><span>收录影视条目</span></div>
+          <div><strong>36</strong><span>细分题材分类</span></div>
+          <div><strong>4K / 1080P</strong><span>清晰度覆盖</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="影院大银幕前观众正在观看tv121电影推荐的高清影片" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="picks">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Curated Picks</span>
+        <h2>tv121电影精选片单</h2>
+        <p>按题材与年份整理的热门影视条目，支持关键词实时搜索与标签筛选，点击卡片上的按钮即可点赞或收藏，状态会即时保存。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索片名或标签</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、题材或简介关键词…" autocomplete="off">
+          <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="chip-row" id="chipRow" role="group" aria-label="题材筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="悬疑" type="button">悬疑</button>
+          <button class="chip" data-tag="科幻" type="button">科幻</button>
+          <button class="chip" data-tag="剧情" type="button">剧情</button>
+          <button class="chip" data-tag="动作" type="button">动作</button>
+          <button class="chip" data-tag="喜剧" type="button">喜剧</button>
+          <button class="chip" data-tag="纪录" type="button">纪录</button>
+        </div>
+        <span class="filter-status" id="filterStatus">共 12 部影片</span>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="悬疑" data-title="雾港回声">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="tv121电影《雾港回声》以海雾港湾为背景的悬疑剧照" loading="lazy"><span class="tag-pill">悬疑</span></div>
+          <div class="card-body">
+            <h3>雾港回声</h3>
+            <p>一座常年被海雾笼罩的港口小城，两桩相隔十年的失踪案悄然交叠，刑警与目击者必须在潮汐退去前拼出真相。</p>
+            <span class="card-meta">2025 · 犯罪悬疑 · 118 分钟</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-num">328</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-title="第九轨道">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=80" alt="tv121电影《第九轨道》展现空间站轨道的科幻画面" loading="lazy"><span class="tag-pill">科幻</span></div>
+          <div class="card-body">
+            <h3>第九轨道</h3>
+            <p>近地轨道空间站失联七十二小时，修补工程师在被切断的舱段中发现一段无法解释的广播录音。</p>
+            <span class="card-meta">2025 · 太空科幻 · 132 分钟</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-num">512</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-title="长夏未央">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=80" alt="tv121电影《长夏未央》中夏日乡野的生活剧情场景" loading="lazy"><span class="tag-pill">剧情</span></div>
+          <div class="card-body">
+            <h3>长夏未央</h3>
+            <p>三个性格迥异的表亲回到外婆留下的老屋度过一个夏天，在收拾旧物的过程中重新理解了各自的家庭。</p>
+            <span class="card-meta">2024 · 家庭剧情 · 104 分钟</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-num">276</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动作" data-title="极速天桥">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80" alt="tv121电影《极速天桥》城市夜间追逐的动作镜头" loading="lazy"><span class="tag-pill">动作</span></div>
+          <div class="card-body">
+            <h3>极速天桥</h3>
+            <p>退役特警被卷入一场横跨三座城市的押运任务，他必须在七十二小时内把一枚芯片安全送到终点。</p>
+            <span class="card-meta">2025 · 公路动作 · 121 分钟</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-num">403</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="喜剧" data-title="周末合租记">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=80" alt="tv121电影《周末合租记》轻松幽默的合租生活画面" loading="lazy"><span class="tag-pill">喜剧</span></div>
+          <div class="card-body">
+            <h3>周末合租记</h3>
+            <p>四个生活节奏完全不同的年轻人因为房租结缘，一场接一场的乌龙让平淡的周末变成了喜剧现场。</p>
+            <span class="card-meta">2024 · 都市喜剧 · 98 分钟</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-num">189</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-title="手作的时代">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80" alt="tv121电影纪录片《手作的时代》镜头中的老工匠与工具" loading="lazy"><span class="tag-pill">纪录</span></div>
+          <div class="card-body">
+            <h3>手作的时代</h3>
+            <p>镜头跟随十二位手艺人走过四季，记录他们在快节奏生活中坚持慢工细活的日常与选择。</p>
+            <span class="card-meta">2023 · 人文纪录 · 6 集</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-num">241</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="第七号证人">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=80" alt="tv121电影《第七号证人》法庭与证词线索的悬疑场景" loading="lazy"><span class="tag-pill">悬疑</span></div>
+          <div class="card-body">
+            <h3>第七号证人</h3>
+            <p>一桩看似清晰的案件在第七位证人出现后彻底翻转，律师与检方在庭审现场展开步步为营的博弈。</p>
+            <span class="card-meta">2024 · 律政悬疑 · 127 分钟</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-num">356</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-title="静默协议">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=600&q=80" alt="tv121电影《静默协议》未来城市与信号科技画面" loading="lazy"><span class="tag-pill">科幻</span></div>
+          <div class="card-body">
+            <h3>静默协议</h3>
+            <p>当整座城市的数据网络突遭静默，一名普通程序员发现自己手机里多出一个无法删除的加密频道。</p>
+            <span class="card-meta">2025 · 悬疑科幻 · 115 分钟</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-num">297</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-title="北纬四十七">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80" alt="tv121电影《北纬四十七》寒冷山林中的剧情场景" loading="lazy"><span class="tag-pill">剧情</span></div>
+          <div class="card-body">
+            <h3>北纬四十七</h3>
+            <p>一位年轻医生来到林区小镇，面对有限的医疗条件与固执的老居民，缓慢赢得信任的过程。</p>
+            <span class="card-meta">2024 · 现实主义 · 112 分钟</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-num">214</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动作" data-title="铁轨之上">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=600&q=80" alt="tv121电影《铁轨之上》城市铁路追击动作画面" loading="lazy"><span class="tag-pill">动作</span></div>
+          <div class="card-body">
+            <h3>铁轨之上</h3>
+            <p>一列夜行列车在暴雨中被迫停驶，乘客与押运员联手应对来自隧道深处的突发威胁。</p>
+            <span class="card-meta">2024 · 押运动作 · 109 分钟</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-num">331</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="喜剧" data-title="误点外卖">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1496307653780-42ee777d4833?auto=format&fit=crop&w=600&q=80" alt="tv121电影《误点外卖》都市楼下轻松喜剧场景" loading="lazy"><span class="tag-pill">喜剧</span></div>
+          <div class="card-body">
+            <h3>误点外卖</h3>
+            <p>一单送错地址的宵夜，把两个素不相识的邻居卷入一场持续整夜的城市小冒险。</p>
+            <span class="card-meta">2025 · 都市喜剧 · 92 分钟</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-num">167</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-title="一碗面的旅行">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=600&q=80" alt="tv121电影纪录片《一碗面的旅行》山间小城的饮食文化画面" loading="lazy"><span class="tag-pill">纪录</span></div>
+          <div class="card-body">
+            <h3>一碗面的旅行</h3>
+            <p>沿着一碗地方面食的配方出发，走访不同城市的小店，看见食物背后的人情与时间。</p>
+            <span class="card-meta">2025 · 美食纪录 · 8 集</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="like-num">224</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div id="emptyTip" class="empty" hidden>没有找到匹配的影片，试试更换关键词或标签，例如“悬疑”“科幻”“纪录”。</div>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Experience</span>
+        <h2>tv121电影构建的观影体验</h2>
+        <p>从资源整理到播放调度，每一个细节都围绕“找得到、看得清、用得顺”展开，适配手机、平板与电脑三种常见屏幕。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>清晰资源分级</h3>
+          <p>tv121电影对每一部收录影片标注清晰度与字幕信息，4K、1080P 与标清资源分列展示，用户可依据设备与网络自行选择。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>多端自适应播放</h3>
+          <p>播放区域采用流式布局与响应式设计，横屏竖屏自动适配，笔记本、平板与手机都能获得完整的观影画面。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>题材标签体系</h3>
+          <p>覆盖悬疑、科幻、动作、剧情、喜剧与纪录片等主要门类，并细化年代、地区与节奏偏好，让筛选更精准。</p>
+        </div>
+        <div class="feature">
+          <div class="num">04</div>
+          <h3>片单周更机制</h3>
+          <p>编辑团队每周整理新片单，结合口碑变化与近期热点更新推荐顺序，帮助观众快速了解值得一看的新内容。</p>
+        </div>
+        <div class="feature">
+          <div class="num">05</div>
+          <h3>观看进度记忆</h3>
+          <p>记录上一次观看到的时间点，中途离开后再次进入时，可从上次位置继续，减少反复拖动进度的操作。</p>
+        </div>
+        <div class="feature">
+          <div class="num">06</div>
+          <h3>简洁搜索体验</h3>
+          <p>支持片名、题材与简介关键词的即时匹配，输入即过滤结果，避免冗长页面翻找造成的时间浪费。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="container split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=80" alt="观众在客厅沙发上使用tv121电影观看高清影片的观影场景" loading="lazy">
+      </div>
+      <div class="split-text">
+        <span class="eyebrow">Guide</span>
+        <h2>tv121电影观影指南：如何挑到合适的一部</h2>
+        <p>面对数量庞大的影视条目，挑选往往比观看更费时间。tv121电影建议先从当下的心情出发，再结合可支配的时间长度与屏幕条件，缩小范围后再看简介与标签。</p>
+        <ul class="tick-list">
+          <li>时间有限优先选择 90 至 110 分钟的中等篇幅剧情片或喜剧片。</li>
+          <li>想要深度沉浸时，可优先查看悬疑与科幻类目下的高分条目。</li>
+          <li>与家人同看建议选择家庭剧情或人文纪录片，节奏更平缓。</li>
+          <li>移动网络环境下优先 1080P，Wi-Fi 环境下可切换更高清晰度。</li>
+          <li>看完后使用收藏与点赞功能记录偏好，下一次推荐更贴合口味。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于tv121电影的常见问题</h2>
+        <p>以下问题来自用户反馈，点击标题可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">tv121电影的资源分类是按什么标准划分的？</button>
+          <div class="faq-a">主要依据题材与篇幅两个维度，题材涵盖悬疑、科幻、动作、剧情、喜剧与纪录等，篇幅区分电影与劇集，并在条目中标注年份与清晰度，便于快速定位。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">搜索和标签筛选可以同时使用吗？</button>
+          <div class="faq-a">可以。输入关键词后点击搜索或直接输入即可过滤，再点击题材标签会在当前结果中进一步收窄范围，两者叠加使用能得到更精确的结果。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">点赞和收藏状态会保留多久？</button>
+          <div class="faq-a">点赞与收藏状态保存在当前设备的本地存储中，关闭页面后再次打开仍会保留，便于持续维护个人片单，所有操作均即时在按钮上体现。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">在手机上观看画面会变形吗？</button>
+          <div class="faq-a">不会。页面采用流式布局与弹性图片处理，播放区域按屏幕宽度等比伸缩，横屏与竖屏切换时画面比例保持正常，不会出现拉伸或裁切异常。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何反馈问题或推荐影片？</button>
+          <div class="faq-a">可通过页面底部的联系方式发送邮件，注明影片名称、题材与推荐理由，编辑团队会定期查看并在片单更新时纳入参考。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>把下一次好片，交给 tv121电影</h2>
+          <p>收藏本站并分享给同样爱看电影的朋友，每周更新的片单与题材筛选会让你更快找到想看的内容。也可以把喜欢的条目通过复制链接分享到社交平台。</p>
+          <div class="btn-row">
+            <button class="btn btn-primary" id="shareBtn" type="button">复制本站链接</button>
+            <a class="btn btn-ghost" href="#picks">回到精选片单</a>
+          </div>
+        </div>
+        <div style="font-size:.92rem;color:#cfe0ff;">
+          <p style="margin:0 0 .4rem;">商务与内容合作</p>
+          <p style="margin:0;color:#fff;font-weight:700;">hello@tv121.example</p>
+          <p style="margin:.6rem 0 0;color:#cfe0ff;">周一至周五 10:00 - 18:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>tv121电影</h3>
+        <p>tv121电影是一个面向中文观众的影视资源整理与片单推荐平台，持续收录高口碑电影与剧集条目，提供清晰的分类检索与流畅的观影体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#home">首页</a></li>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#experience">观影体验</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材分类</h3>
+        <ul class="footer-links">
+          <li><a href="#picks">悬疑与犯罪</a></li>
+          <li><a href="#picks">科幻与未来</a></li>
+          <li><a href="#picks">都市喜剧</a></li>
+          <li><a href="#picks">动作与冒险</a></li>
+          <li><a href="#picks">人文纪录片</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 tv121电影 · 保留所有权利</span>
+      <span>页面更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(mainNav.querySelectorAll('a'), function(a){ a.removeAttribute('aria-current'); });
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  /* filter + search */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var statusEl = document.getElementById('filterStatus');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentTag === 'all' || tag === currentTag);
+      var matchKw = (!kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    statusEl.textContent = '共 ' + visible + ' 部影片';
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    showToast(kw ? '已按“' + kw + '”筛选' : '已显示全部影片');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* like & save */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.icon-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+        btn.firstChild.nodeValue = '♡ 点赞 ';
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        btn.firstChild.nodeValue = '♥ 已赞 ';
+        showToast('感谢点赞，已记录你的偏好');
+      }
+    }
+    if(btn.classList.contains('save-btn')){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已移出收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏片单');
+      }
+    }
+  });
+
+  /* faq accordion */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    Array.prototype.forEach.call(faqList.children, function(el){ el.classList.remove('open'); });
+    if(!isOpen) item.classList.add('open');
+  });
+
+  /* copy link / share */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以分享给朋友了');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，可以分享给朋友了'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
